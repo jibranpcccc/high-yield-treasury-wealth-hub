@@ -1,5 +1,24 @@
 [
   {
+    "id": "high-yield-cash-treasury-bills-hub-discord-27",
+    "title": "Real Estate Entrepreneurs Syndicate",
+    "platform": "Discord",
+    "category": "Entrepreneurs",
+    "memberCount": "55,000+ members",
+    "description": "Founders, flippers, and wholesalers sharing live deal contracts, title company contacts, and private lenders.",
+    "joinUrl": "https://www.reddit.com/r/Entrepreneur/",
+    "tags": [
+      "entrepreneurs",
+      "private-lenders",
+      "discord",
+      "dealflow"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "high-yield-cash-treasury-bills-hub-discord-26",
     "title": "Business & Real Estate Network",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1233,24 +1252,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "high-yield-cash-treasury-bills-hub-discord-27",
-    "title": "Real Estate Entrepreneurs Syndicate",
-    "platform": "Discord",
-    "category": "Entrepreneurs",
-    "memberCount": "55,000+ members",
-    "description": "Founders, flippers, and wholesalers sharing live deal contracts, title company contacts, and private lenders.",
-    "joinUrl": "https://www.reddit.com/r/Entrepreneur/",
-    "tags": [
-      "entrepreneurs",
-      "private-lenders",
-      "discord",
-      "dealflow"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "high-yield-cash-treasury-bills-hub-telegram-28",
