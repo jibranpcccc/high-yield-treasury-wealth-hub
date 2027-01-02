@@ -1,5 +1,24 @@
 [
   {
+    "id": "high-yield-cash-treasury-bills-hub-telegram-28",
+    "title": "Property Investors Global Telegram Channel",
+    "platform": "Telegram",
+    "category": "Telegram",
+    "memberCount": "18,500+ members",
+    "description": "Daily verified property deal flow, worldwide market analysis, and real estate investing strategies.",
+    "joinUrl": "https://t.me/propertyinvestors",
+    "tags": [
+      "telegram",
+      "property-deals",
+      "dealflow",
+      "global"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "high-yield-cash-treasury-bills-hub-discord-27",
     "title": "Real Estate Entrepreneurs Syndicate",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1252,24 +1271,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "high-yield-cash-treasury-bills-hub-telegram-28",
-    "title": "Property Investors Global Telegram Channel",
-    "platform": "Telegram",
-    "category": "Telegram",
-    "memberCount": "18,500+ members",
-    "description": "Daily verified property deal flow, worldwide market analysis, and real estate investing strategies.",
-    "joinUrl": "https://t.me/propertyinvestors",
-    "tags": [
-      "telegram",
-      "property-deals",
-      "dealflow",
-      "global"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "high-yield-cash-treasury-bills-hub-telegram-29",
